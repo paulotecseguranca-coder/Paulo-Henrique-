@@ -1,0 +1,8 @@
+{
+  "name": "Remix: MultiSync Calendar",
+  "description": "Calendário inteligente para sincronizar eventos do Google, Outlook, iCal e locais em um único painel centralizado, com notificações de lembrete personalizadas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
